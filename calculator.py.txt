@@ -1,0 +1,43 @@
+# Functions for calculations
+def add_numbers(x, y):
+    return x + y
+
+def subtract_numbers(x, y):
+    return x - y
+
+def multiply_numbers(x, y):
+    return x * y
+
+def divide_numbers(x, y):
+    if y == 0:
+        return "Error! Division by zero."
+    return x / y
+
+# Main program loop
+while True:
+    print("\n*** My Simple Calculator ***")
+    print("A. Add numbers")
+    print("B. Subtract numbers")
+    print("C. Multiply numbers")
+    print("D. Divide numbers")
+    print("E. Exit")
+
+    user_choice = input("Choose option (A-E): ").upper()
+
+    if user_choice == 'E':
+        print("Bye! See you soon ")
+        break
+    else:
+        first_number = float(input("Enter first number: "))
+        second_number = float(input("Enter second number: "))
+
+        if user_choice == 'A':
+            print("Answer =", add_numbers(first_number, second_number))
+        elif user_choice == 'B':
+            print("Answer =", subtract_numbers(first_number, second_number))
+        elif user_choice == 'C':
+            print("Answer =", multiply_numbers(first_number, second_number))
+        elif user_choice == 'D':
+            print("Answer =", divide_numbers(first_number, second_number))
+        else:
+            print("Invalid option! Please try again https://github.com/newhttps://github.com/new")
